@@ -1,0 +1,59 @@
+1
+00:00:03,212 --> 00:00:09,493
+Forty thousand dollars across fifty-four clients: without clear tiers, every account manager argues for
+
+2
+00:00:09,493 --> 00:00:13,822
+their own list and top clients get the same bottle three years running.
+
+3
+00:00:14,772 --> 00:00:19,818
+This Parisian marble-and-brass étagère places every eligible client on
+
+4
+00:00:19,818 --> 00:00:23,782
+its tier shelf, sized by exact water-filled allocation.
+
+5
+00:00:24,583 --> 00:00:30,263
+Switching to the Unpicked lens highlights clients still waiting for a gift selection.
+
+6
+00:00:31,075 --> 00:00:36,675
+The Over-budget lens surfaces gifts exceeding their allocation by more than ten percent.
+
+7
+00:00:37,487 --> 00:00:42,098
+Clicking a Today exception focuses that client token
+
+8
+00:00:42,098 --> 00:00:47,418
+and shows its allocation, utilisation, and prior-year gifts.
+
+9
+00:00:48,231 --> 00:00:53,991
+Switching to Account manager view scopes the étagère strictly to that manager’s clients.
+
+10
+00:00:54,797 --> 00:00:58,344
+In the Observatory, adjusting a tier cut-off previews
+
+11
+00:00:58,344 --> 00:01:01,757
+winners and losers purely before anything is saved.
+
+12
+00:01:02,604 --> 00:01:06,069
+In the Almanac, entering a gift sent within the last three
+
+13
+00:01:06,069 --> 00:01:09,654
+years is blocked immediately and names the year it was sent.
+
+14
+00:01:10,458 --> 00:01:14,966
+Finally, the Ephemeris exports the complete allocation ledger
+
+15
+00:01:14,966 --> 00:01:17,478
+to CSV, summing to the exact cent.
